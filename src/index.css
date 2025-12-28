@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f9fafb;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark-mode .sidebar {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  border-right: 1px solid #334155;
+}
+
+body.dark-mode .header {
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .search-input {
+  background: #0f172a;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+body.dark-mode .search-input::placeholder {
+  color: #64748b;
+}
+
+body.dark-mode .search-input:focus {
+  border-color: #667eea;
+  background: #1e293b;
+}
+
+body.dark-mode .menu-btn,
+body.dark-mode .notification-btn,
+body.dark-mode .theme-toggle-btn {
+  color: #94a3b8;
+}
+
+body.dark-mode .menu-btn:hover,
+body.dark-mode .notification-btn:hover,
+body.dark-mode .theme-toggle-btn:hover {
+  background: #334155;
+  color: #667eea;
+}
+
+body.dark-mode .user-profile:hover {
+  background: #334155;
+}
+
+body.dark-mode .user-name {
+  color: #e2e8f0;
+}
+
+body.dark-mode .user-role {
+  color: #94a3b8;
+}
+
+body.dark-mode .page-content {
+  background: #0f172a;
+}
+
+body.dark-mode .card,
+body.dark-mode .project-card,
+body.dark-mode .asset-card,
+body.dark-mode .client-card,
+body.dark-mode .team-card,
+body.dark-mode .review-card,
+body.dark-mode .report-card,
+body.dark-mode .stat-card,
+body.dark-mode .billing-stat,
+body.dark-mode .invoices-card {
+  background: #1e293b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode .card-header h2,
+body.dark-mode .project-card-header h3,
+body.dark-mode .asset-name,
+body.dark-mode .client-info h3,
+body.dark-mode .team-card h3,
+body.dark-mode .user-name,
+body.dark-mode .member-name,
+body.dark-mode .stat-value {
+  color: #e2e8f0;
+}
+
+body.dark-mode .subtitle,
+body.dark-mode .stat-label,
+body.dark-mode .project-client,
+body.dark-mode .asset-meta,
+body.dark-mode .client-contact,
+body.dark-mode .team-role,
+body.dark-mode .member-role {
+  color: #94a3b8;
+}
+
+body.dark-mode .project-item,
+body.dark-mode .search-box,
+body.dark-mode .toolbar-btn,
+body.dark-mode .filter-btn,
+body.dark-mode .status-filter,
+body.dark-mode .team-contact,
+body.dark-mode .team-workload,
+body.dark-mode .project-meta-grid,
+body.dark-mode .review-details,
+body.dark-mode .revenue-stats {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+body.dark-mode .toolbar-btn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: transparent;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background: #0f172a;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus {
+  border-color: #667eea;
+  background: #1e293b;
+}
+
+body.dark-mode .invoices-table th {
+  color: #94a3b8;
+  border-bottom-color: #334155;
+}
+
+body.dark-mode .invoices-table td {
+  color: #e2e8f0;
+  border-bottom-color: #334155;
+}
+
+body.dark-mode .view-project-btn,
+body.dark-mode .view-client-btn,
+body.dark-mode .view-profile-btn,
+body.dark-mode .btn-secondary {
+  background: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+body.dark-mode .view-project-btn:hover,
+body.dark-mode .view-client-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+body.dark-mode .action-btn {
+  background: #334155;
+  color: #94a3b8;
+}
+
+body.dark-mode .action-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
