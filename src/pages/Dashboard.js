@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
-import { TrendingUp, FolderKanban, CheckCircle, Clock, DollarSign, Users, BarChart3, Cloud, CloudRain, Sun, CloudSnow } from 'lucide-react';
+import { FolderKanban, CheckCircle, Clock, DollarSign, Users, BarChart3, Cloud, CloudRain, Sun, CloudSnow } from 'lucide-react';
 import { activities } from '../data/mockData';
 import './Dashboard.css';
 
@@ -69,12 +68,7 @@ const Dashboard = () => {
         // Get user's location
         if (navigator.geolocation) {
           navigator.geolocation.getCurrentPosition(
-            async (position) => {
-              const { latitude, longitude } = position.coords;
-              
-              // Using OpenWeatherMap API (free tier)
-              const apiKey = 'demo'; // Replace with actual API key or use demo data
-              
+            async () => {
               // For demo purposes, using mock data based on time
               const hour = new Date().getHours();
               const mockWeather = {
